@@ -1,0 +1,168 @@
+<div id="ox">
+<section id="thanks" hidden>
+  <a class="mark" href="/">ORIEX</a>
+  <h2>Got it. Thank you.</h2>
+  <p>Square is emailing your receipt. Hang on to it.</p>
+  <p>If you preordered the Lead Responder, we'll send it to that same email by January 9, 2027. If we're late, you get a full refund.</p>
+  <p>If you bought a setup or the monthly plan, send us a message on Facebook so we can get started.</p>
+  <a class="btn" href="https://www.facebook.com/oriexhq">Message Oriex on Facebook</a>
+</section>
+<header id="hero">
+  <img id="still" alt="The Oriex figure: white and cyan armor, white hood, black visor, one hand holding up a glowing hologram" crossorigin="anonymous" src="https://cdn.jsdelivr.net/gh/K1ngPuma/Oriex@main/assets/avatar.jpg">
+  <canvas id="live" aria-hidden="true"></canvas>
+  <nav aria-label="Main">
+    <a class="mark" href="#hero">ORIEX</a>
+    <a class="hide" href="#kits">Kits</a>
+    <a href="#prices">Prices</a>
+    <a class="hide" href="#questions">Questions</a>
+  </nav>
+  <div class="pitch">
+    <h1><span>Your leads get answered.</span> <span>You stay asleep.</span></h1>
+    <p>Oriex builds small AI systems that write back to your leads, sort your inbox and draft your posts. Everything runs on Claude, inside your own accounts.</p>
+    <div class="acts">
+      <a class="btn" data-link="kit" href="#prices">Preorder the $29 kit</a>
+      <a class="btn pale" href="#prices">Have us set it up</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="kits">
+  <div class="top">
+    <h2>Three kits for the work you keep putting off</h2>
+    <p>The Lead Responder is up for preorder now. The other two kits come next.</p>
+  </div>
+
+  <div class="plate lead">
+    <div>
+      <h3>AI Lead Responder</h3>
+      <p>Somebody fills out your form. Claude reads it, writes a real reply using your prices and your tone, and sends it from your own Gmail. The lead gets saved in a Google Sheet so nobody goes missing.</p>
+      <div class="pick" role="group" aria-label="Pick a sample business">
+        <button type="button" aria-pressed="true">Plumber</button>
+        <button type="button" aria-pressed="false">Hair salon</button>
+        <button type="button" aria-pressed="false">Dog groomer</button>
+      </div>
+      <p class="hint">Sample leads we made up to show you how it reads.</p>
+    </div>
+    <div class="chain" aria-live="polite">
+      <div class="msg in"><b id="who"></b><span id="ask"></span></div>
+      <div class="msg out"><b>Your reply, written by Claude</b><span id="ans"></span></div>
+      <div class="row">
+        <div><span>Name</span><span>Phone</span><span>Needs</span><span>Status</span></div>
+        <div><span id="rn"></span><span id="rp"></span><span id="rj"></span><span>Replied</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pair">
+    <div class="plate">
+      <h3>AI Inbox Sorter</h3>
+      <p>Every hour your new email gets a label and the replies get drafted. You read them, fix what you want and hit send.</p>
+      <ul class="mail">
+        <li><i class="l">Lead</i>Do you guys work weekends?</li>
+        <li><i class="c">Client</i>Can we move Thursday to Friday</li>
+        <li><i>Bill</i>Your March invoice is ready</li>
+        <li><i>Junk</i>Rank number one on Google today</li>
+      </ul>
+    </div>
+    <div class="plate">
+      <h3>AI Content Machine</h3>
+      <p>Drop a rough idea in a sheet. Get captions back for Facebook, Instagram and LinkedIn, a week at a time. You still choose what goes up.</p>
+      <div class="posts">
+        <div class="idea">Your idea: that water heater from 1987</div>
+        <div><b>Facebook</b>This water heater is older than our newest plumber. It finally quit on Tuesday.</div>
+        <div><b>Instagram</b>1987 called. It wants its water heater back.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="prices">
+  <h2>Pick how much of it you want to touch</h2>
+  <p>It's the same system at every price. What changes is who does the work.</p>
+  <div class="ladder">
+    <div class="rung r1">
+      <h3>Copy the code</h3>
+      <div class="price">$29</div>
+      <p>Preorder the AI Lead Responder. You get the code, a setup guide and an install video by January 9, 2027, or your money back.</p>
+      <a class="btn" data-link="kit" href="#prices">Preorder the $29 kit</a>
+    </div>
+    <div class="rung r2">
+      <h3>We set it up</h3>
+      <div class="price">$497</div>
+      <p>We install it in your accounts and test it with you before we call it done. One payment.</p>
+      <a class="btn ink" data-link="setup" href="#prices">Get set up for $497</a>
+    </div>
+    <div class="rung r3">
+      <h3>We keep it running</h3>
+      <div class="price">$250<small> a month</small></div>
+      <p>After setup we watch it, fix it if something breaks, and tweak it every month so it keeps sounding like you.</p>
+      <a class="btn ink" data-link="monthly" href="#prices">Start for $250 a month</a>
+    </div>
+  </div>
+</section>
+
+<section id="questions">
+  <div class="face"><img id="close" alt=""></div>
+  <div class="qs">
+    <h2>Stuff people ask first</h2>
+    <details open><summary>What do I need before I buy?</summary><p>A Google account for all three. The Lead Responder also needs your own Claude API key with a few dollars of credit on it. The Inbox Sorter and Content Machine need a paid Claude plan, Pro or higher.</p></details>
+    <details><summary>When do I get the $29 kit?</summary><p>It's a preorder for the AI Lead Responder. We send it by January 9, 2027. If we're late, you get a full refund.</p></details>
+    <details><summary>Do I have to know how to code?</summary><p>No. You copy, paste and follow the guide. If you hit a wall, get the $497 setup and we'll do it for you.</p></details>
+    <details><summary>Will it send emails without me looking?</summary><p>The Lead Responder does, because that's the whole point of it. You can switch it to save drafts if you'd rather check them first. The other two only write drafts.</p></details>
+    <details><summary>What does it cost to run?</summary><p>You pay Anthropic directly for what you use, either your Claude plan or your API credit. We don't add anything on top of that.</p></details>
+    <details><summary>Who's behind the mask?</summary><p>Oriex is a brand of Sergeants Inc. The one in the armor does the talking.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <h2>Go to bed. Let it answer the next one.</h2>
+  <div class="acts">
+    <a class="btn" data-link="kit" href="#prices">Preorder the $29 kit</a>
+    <a class="btn pale" href="#prices">Have us set it up</a>
+  </div>
+  <small><span>Oriex is a brand of Sergeants Inc.</span><a data-link="facebook" href="#hero" hidden>Facebook</a></small>
+</footer>
+<div id="note" role="status" hidden></div>
+
+<script>
+{
+/* ---------- links ---------- */
+const note=document.getElementById('note');let nt;
+document.querySelectorAll('[data-link]').forEach(a=>{
+  const k=a.dataset.link,u=LINKS[k];
+  if(u){a.href=u;a.hidden=false}
+  else a.addEventListener('click',e=>{
+    if(!a.closest('#prices'))return;                      // scrolls down to the prices
+    e.preventDefault();
+    note.textContent='Checkout opens soon.';
+    note.hidden=false;clearTimeout(nt);nt=setTimeout(()=>note.hidden=true,3000);
+  });
+});
+
+/* ---------- sample leads ---------- */
+const leads=[
+ ['Dana, from your website form',"Kitchen sink is backed up and it's starting to smell. Can someone come this week?","Hi Dana, that smell usually means the clog is sitting in the trap, so let's get to it before it gets worse. A drain clearing starts at $145. I have Wednesday morning or Thursday after 2. Which works?",'Dana','555-0142','Sink clog'],
+ ['Marcus, from your website form',"Getting married on the 14th and my barber moved away. Any chance you do beard trims too?","Congrats, Marcus! Yes, we do both. Cut and beard together is $55. I'd come in two days before so it settles in. Want me to hold the 12th at 4?",'Marcus','555-0187','Cut and beard'],
+ ['Priya, from your website form',"My doodle is one giant mat. I'm embarrassed. How much?","Please don't be, Priya, doodles do this to everybody. A full groom starts at $95, and matting can add some time. Send a photo if you can and I'll give you a real number. Is Saturday morning any good?",'Priya','555-0119','Doodle groom']];
+const put=i=>['who','ask','ans','rn','rp','rj'].forEach((id,j)=>document.getElementById(id).textContent=leads[i][j]);
+const picks=[...document.querySelectorAll('.pick button')];
+picks.forEach((b,i)=>b.onclick=()=>{picks.forEach(x=>x.setAttribute('aria-pressed',x===b));put(i)});
+put(0);
+
+}
+</script>
+</div>
+<script>
+{
+/* our own scrolling, so Carrd doesn't treat #kits as one of its sections */
+document.querySelectorAll('#ox a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  if(e.defaultPrevented)return;e.preventDefault();e.stopImmediatePropagation();
+  document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+}));
+/* Square sends buyers to ?thanks after checkout */
+if(/[?&]thanks/.test(location.search))document.getElementById('thanks').hidden=false;
+}
+</script>
+<script src="https://cdn.jsdelivr.net/gh/K1ngPuma/Oriex@main/assets/avatar.js"></script>
